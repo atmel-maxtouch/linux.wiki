@@ -1,0 +1,1 @@
+# Linux drivers for Atmel maXTouch touchscreen controllers
