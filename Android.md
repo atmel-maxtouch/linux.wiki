@@ -52,6 +52,24 @@ Prior to 4.0 ICS, this patch is required:
 After 4.0 ICS, the firmware loader is enabled by default and located in
 `system/core/init/devices.c`.
 
+IDC file
+--------
+
+The Android input layer contains some scaling factors that are applied to
+normalise the area and pressure (amplitude) as reported up to apps. This is
+applied prior to gesture detection (eg Android pinch) so it may affect the
+gestures as they describe.
+
+The parameters are documented here:
+http://source.android.com/devices/input/touch-devices.html#touchsizecalibration
+http://source.android.com/devices/input/touch-devices.html#touchpressurecalibration
+
+The values should be calibrated so a reading of 1.0 after scaling corresponds
+to a standard finger size.
+
+The orientation calibration should be set to `touch.orientation.calibration = vector`
+otherwise vector information will be converted incorrectly.
+
 Debugging tools
 ---------------
 
