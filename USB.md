@@ -52,7 +52,7 @@ distributions.
 Bootloader
 ----------
 
-Firmware can be updated via There is some tool support via
+Firmware can be updated via
 [mxt-app](https://github.com/atmel-maxtouch/mxt-app/blob/master/README.md#usb)
 
 maXTouch chips are designed to revert to bootloader mode if not accessed
