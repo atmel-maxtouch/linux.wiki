@@ -3,7 +3,7 @@ atmel_mxt_ts Release History
 
 #### maxtouch-20150501
 
-Changes since maxtouch-v3.0-20140316
+Changes since maxtouch-20140619
  * Fix issue with edge triggering and probe when finger already down
  * Update bootloader code to make it fully interrupt driven
  * Update config CRC calculation for chips with T71
