@@ -6,5 +6,5 @@ machine (e.g. VMWare). The drivers have been developed and tested using
 Ubuntu Linux, although most other recent Linux distributions should be
 suitable.
 
-The drivers are mainly developed using a Beagleboard XM, connected to 
+The drivers are mainly developed using a Beagleboard XM, connected to
 Atmel EVKs via the expansion header.

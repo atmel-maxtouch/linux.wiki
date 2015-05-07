@@ -1,8 +1,8 @@
 Debug Interface
 ---------------
 
-A sysfs interface has been added to the `atmel_mxt_ts` driver to 
-provide an API for user space utilities. The interface is provided as a 
+A sysfs interface has been added to the `atmel_mxt_ts` driver to
+provide an API for user space utilities. The interface is provided as a
 series of files under the sysfs filesystem.
 
 The files should be in the location:

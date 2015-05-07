@@ -59,7 +59,7 @@ from eg:
 
 replace `maxtouch-v3.14` with the branch or tag that you wish to use.
 
-These files should be placed in the equivalent directories of your 
+These files should be placed in the equivalent directories of your
 kernel tree, replacing any existing versions.
 
 #### Kconfig
@@ -87,7 +87,7 @@ obj-$(CONFIG_TOUCHSCREEN_ATMEL_MXT)     += atmel_mxt_ts.o
 
 ### Merging driver changes using git
 
-If you are using the exact version as a branch or tag, changes from our 
+If you are using the exact version as a branch or tag, changes from our
 repository can be merged into your kernel tree using git.
 
 To add the remote configuration:

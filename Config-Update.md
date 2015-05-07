@@ -6,13 +6,13 @@ The maXTouch chip contains a configuration which is stored in NVRAM.
 Formats
 -------
 
-There are several configuration file formats. For further information, 
-`E-9078 - Object Server Configuration File Format` is available from 
+There are several configuration file formats. For further information,
+`E-9078 - Object Server Configuration File Format` is available from
 Atmel under NDA.
 
 ### OBP_RAW
 
-Raw files are in an easily-generated and easily-parsed format. Raw 
+Raw files are in an easily-generated and easily-parsed format. Raw
 config files are given a `.raw` (or sometimes `.cfg`) file extension.
 
 This format is supported by the kernel driver.
@@ -32,12 +32,12 @@ It may also be (saved by mxt-app)[https://github.com/atmel-maxtouch/mxt-app/blob
 
 ### .xcfg
 
-Extended config files are laid out as per standard Windows INI files 
-(see http://en.wikipedia.org/wiki/INI_file), with the addition of 
-extra information about the chip, the size of objects, and the size and 
-offset of each field in each object. They also contain a comments 
-section containing a history of changes made to the file, and can 
-contain arbitrary text. Extended config files are denoted by a .xcfg 
+Extended config files are laid out as per standard Windows INI files
+(see http://en.wikipedia.org/wiki/INI_file), with the addition of
+extra information about the chip, the size of objects, and the size and
+offset of each field in each object. They also contain a comments
+section containing a history of changes made to the file, and can
+contain arbitrary text. Extended config files are denoted by a .xcfg
 file extension.
 
 ```
@@ -72,7 +72,7 @@ OBJECT_SIZE=64
 
 ### .cfg
 
-An deprecated INI-style format. It isn't supported by currently 
+An deprecated INI-style format. It isn't supported by currently
 available tools.
 
 ```
@@ -112,5 +112,5 @@ firmware is updated.
 When the `cfg_name` parameter is set in platform data, module insertion
 will trigger the configuration download.
 
-The configuration file can be compiled into the kernel - see 
+The configuration file can be compiled into the kernel - see
 CONFIG\_FIRMWARE\_IN\_KERNEL.

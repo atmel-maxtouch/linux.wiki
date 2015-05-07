@@ -120,7 +120,7 @@ Changes since maxtouch-v3.0-20121214:
  * Fix to T100 tool type
  * Bootloader address fix
  * Ignore CHG line errors after bootloading
- * Allow missing objects when downgrading firmware 
+ * Allow missing objects when downgrading firmware
 
 Files:
   *  https://github.com/atmel-maxtouch/linux/raw/maxtouch-v3.0-20130503/drivers/input/touchscreen/atmel_mxt_ts.c
@@ -153,7 +153,7 @@ Changes since maxtouch-v3.0-20130412:
 
 Files:
   *  https://github.com/atmel-maxtouch/linux/raw/maxtouch-v3.0-20130412/drivers/input/touchscreen/atmel_mxt_ts.c
-  *  https://github.com/atmel-maxtouch/linux/raw/maxtouch-v3.0-20130412/include/linux/i2c/atmel_mxt_ts.h 
+  *  https://github.com/atmel-maxtouch/linux/raw/maxtouch-v3.0-20130412/include/linux/i2c/atmel_mxt_ts.h
 
 Notes:
  *  T18 CTRL should be configured with CHG in Mode 1, level triggering is recommended, however RETRIGEN should be enabled if edge triggering is used
@@ -178,7 +178,7 @@ Changes since maxtouch-v3.0-16-Oct-2012:
 Files:
   *  https://github.com/atmel-maxtouch/linux/commits/maxtouch-v3.0-20121214
   *  https://github.com/atmel-maxtouch/linux/raw/maxtouch-v3.0-20121214/drivers/input/touchscreen/atmel_mxt_ts.c
-  *  https://github.com/atmel-maxtouch/linux/raw/maxtouch-v3.0-20121214/include/linux/i2c/atmel_mxt_ts.h 
+  *  https://github.com/atmel-maxtouch/linux/raw/maxtouch-v3.0-20121214/include/linux/i2c/atmel_mxt_ts.h
 
 Notes:
   *  T18 CTRL should be configured with CHG in Mode 1, level triggering is recommended, however RETRIGEN should be enabled if edge triggering is used
@@ -194,14 +194,14 @@ Known issues:
 
 Files:
   *  https://raw.github.com/atmel-maxtouch/linux/maxtouch-v2.6.35-13-Nov-2012/drivers/input/touchscreen/atmel_mxt_ts.c
-  *  https://raw.github.com/atmel-maxtouch/linux/maxtouch-v2.6.35-13-Nov-2012/include/linux/i2c/atmel_mxt_ts.h 
+  *  https://raw.github.com/atmel-maxtouch/linux/maxtouch-v2.6.35-13-Nov-2012/include/linux/i2c/atmel_mxt_ts.h
 
 Notes:
   *  T18 CTRL should be configured with CHG in Mode 1, level triggering is recommended, however RETRIGEN should be enabled if edge triggering is used
   *  IRQF_ONESHOT should be enabled in irqflags
 
-Known issues: 
- * dmesg output occasionally reports following benign messages: 
+Known issues:
+ * dmesg output occasionally reports following benign messages:
   * Interrupt triggered but zero messages
   * Unexpected invalid message
  * Bug in T9 message decoding (can provide fix)
@@ -219,7 +219,7 @@ Changes since maxtouch-v3.0-4-Sep-2012:
 
 Files:
   *  https://github.com/atmel-maxtouch/linux/raw/maxtouch-v3.0-16-Oct-2012/drivers/input/touchscreen/atmel_mxt_ts.c
-  *  https://github.com/atmel-maxtouch/linux/raw/maxtouch-v3.0-16-Oct-2012/include/linux/i2c/atmel_mxt_ts.h 
+  *  https://github.com/atmel-maxtouch/linux/raw/maxtouch-v3.0-16-Oct-2012/include/linux/i2c/atmel_mxt_ts.h
 
 Notes:
   *  T18 CTRL should be configured with CHG in Mode 1, level triggering is recommended, however RETRIGEN should be enabled if edge triggering is used
@@ -237,14 +237,14 @@ Backport of maxtouch-v3.0-4-Sep-2012:
 Files:
   *  https://github.com/atmel-maxtouch/linux/commits/maxtouch-v2.6.35-15-Oct-2012
   *  https://raw.github.com/atmel-maxtouch/linux/maxtouch-v2.6.35-15-Oct-2012/drivers/input/touchscreen/atmel_mxt_ts.c
-  *  https://raw.github.com/atmel-maxtouch/linux/maxtouch-v2.6.35-15-Oct-2012/include/linux/i2c/atmel_mxt_ts.h 
+  *  https://raw.github.com/atmel-maxtouch/linux/maxtouch-v2.6.35-15-Oct-2012/include/linux/i2c/atmel_mxt_ts.h
 
 Notes:
   *  T18 CTRL should be configured with CHG in Mode 1, level triggering is recommended, however RETRIGEN should be enabled if edge triggering is used
   *  IRQF_ONESHOT should be enabled in irqflags
 
-Known issues: 
-  * dmesg output occasionally reports following benign messages: 
+Known issues:
+  * dmesg output occasionally reports following benign messages:
     * Interrupt triggered but zero messages
     * Unexpected invalid message
 
@@ -256,7 +256,7 @@ Known issues:
 
 Files:
   *  https://github.com/atmel-maxtouch/linux/raw/maxtouch-v3.0-4-Sep-2012/drivers/input/touchscreen/atmel_mxt_ts.c
-  *  https://github.com/atmel-maxtouch/linux/raw/maxtouch-v3.0-4-Sep-2012/include/linux/i2c/atmel_mxt_ts.h 
+  *  https://github.com/atmel-maxtouch/linux/raw/maxtouch-v3.0-4-Sep-2012/include/linux/i2c/atmel_mxt_ts.h
 
 Notes:
   *  T18 CTRL should be configured with CHG in Mode 1, level triggering is recommended, however RETRIGEN should be enabled if edge triggering is used
@@ -289,11 +289,11 @@ Errata:
   *  Read object table and information block in single i2c transactions
   *  Remove static #define for MSG length
   *  Add version/build sysfs entries
-  *  Numerous other small improvements and bugfixes 
+  *  Numerous other small improvements and bugfixes
 
 Files:
   *  https://github.com/atmel-maxtouch/linux/raw/maxtouch-v3.0-16-Aug-2012/drivers/input/touchscreen/atmel_mxt_ts.c
-  *  https://github.com/atmel-maxtouch/linux/raw/maxtouch-v3.0-16-Aug-2012/include/linux/i2c/atmel_mxt_ts.h 
+  *  https://github.com/atmel-maxtouch/linux/raw/maxtouch-v3.0-16-Aug-2012/include/linux/i2c/atmel_mxt_ts.h
 
 Notes:
   *  T18 CTRL should be configured with CHG in Mode 1, level triggering is recommended, however RETRIGEN should be enabled if edge triggering is used
@@ -305,7 +305,7 @@ Notes:
 
 Backport of maxtouch-v2.6.35-7-Feb-2012:
  * Address API differences in 2.6.28
- * Rework touch event handling for single touch 
+ * Rework touch event handling for single touch
  * Fix small bugs with newlines in dmesg output
 
 Files:
@@ -345,7 +345,7 @@ Files:
 
 Known issues:
  * MXT_MAX_FINGER should be updated appropriately for the chip being used (set to maximum number of touches * number of T9 instances)
- * Driver initialisation can fail if touches are present on startup - http://code.google.com/p/chromium-os/issues/detail?id=22220 
+ * Driver initialisation can fail if touches are present on startup - http://code.google.com/p/chromium-os/issues/detail?id=22220
 
 ---
 #### [maxtouch-v2.6.35-23-Jan-2012](https://github.com/atmel-maxtouch/linux/commits/maxtouch-v2.6.35-23-Jan-2012)

@@ -1,9 +1,9 @@
 USB HID Digitizer Support
 =========================
 
-Some Atmel maXTouch chips may be attached via USB and use standard HID 
-Digitizer support. This is configured using the T43 Digitizer HID 
-Configuration object. The Linux kernel supports this protocol directly, 
+Some Atmel maXTouch chips may be attached via USB and use standard HID
+Digitizer support. This is configured using the T43 Digitizer HID
+Configuration object. The Linux kernel supports this protocol directly,
 using the hid-multitouch driver. This was added in Linux v2.6.38.
 
 Kernel config
@@ -52,7 +52,7 @@ distributions.
 Bootloader
 ----------
 
-Firmware can be updated via There is some tool support via 
+Firmware can be updated via There is some tool support via
 [mxt-app](https://github.com/atmel-maxtouch/mxt-app/blob/master/README.md#usb)
 
 maXTouch chips are designed to revert to bootloader mode if not accessed

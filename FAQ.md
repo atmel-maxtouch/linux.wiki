@@ -8,8 +8,8 @@ We have ported our driver into a range of Linux kernels
 
 #### What is the plan for upstreaming the github driver to Linux mainline kernel?
 
-We are currently working with the upstream Linux kernel maintainers to 
-upstream our driver changes. For information about this, read the 
+We are currently working with the upstream Linux kernel maintainers to
+upstream our driver changes. For information about this, read the
 linux-input mailing list.
 
 The current patch queue for mainline submission can be seen at:
@@ -40,7 +40,7 @@ to:
 
 * Physical connection issue between the chip and the host. Make sure
   I2C and CHG line connections are OK.
-* Host uses incorrect I2C address to access the chip. The correct 
+* Host uses incorrect I2C address to access the chip. The correct
   address can be found in the data sheet.
 
 #### How does your driver handle firmware upgrades? Do I have to modify it to support a new firmware?
@@ -66,10 +66,10 @@ to stop the reporting of every bit of active touch state in every sync.
 This works well with maXTouch because a touch message is only generated
 when the touch state changes.
 
-We have older branches for Linux v2.6.35 and v2.6.28 (before MT slots) 
+We have older branches for Linux v2.6.35 and v2.6.28 (before MT slots)
 which may be updated on customer request.
 
 #### The driver in my system doesn't support the DebugInterface. Can I still use tool support?
 
-You may be able to use the i2c-dev interface, see 
+You may be able to use the i2c-dev interface, see
 [mxt-app](https://github.com/atmel-maxtouch/mxt-app/blob/master/README.md#i2c-debug-interface)

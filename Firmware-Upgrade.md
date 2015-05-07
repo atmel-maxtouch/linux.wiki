@@ -4,17 +4,17 @@ Firmware Upgrade
 A maXTouch chip may support different firmware versions, however only
 compatible firmware will be accepted by the chip.
 
-The firmware is provided from Atmel in an encrypted .enc format as 
+The firmware is provided from Atmel in an encrypted .enc format as
 ASCII HEX.
 
 Firmware upgrade and configuration
 ----------------------------------
 
-Changes between firmware versions may result in removal or addition of 
-individual configuration settings and entire objects. This alters the 
-configuration CRC. This means that when the firmware is upgraded, 
-normally a new configuration will need to be loaded to the chip. The 
-kernel driver will attempt to upgrade/downgrade configuration 
+Changes between firmware versions may result in removal or addition of
+individual configuration settings and entire objects. This alters the
+configuration CRC. This means that when the firmware is upgraded,
+normally a new configuration will need to be loaded to the chip. The
+kernel driver will attempt to upgrade/downgrade configuration
 automatically.
 
 Using atmel\_mxt\_ts kernel driver
@@ -85,6 +85,6 @@ mxt-app --flash file.enc
 Further information
 -------------------
 
-The document `QTAN0051 - Bootloader` gives additional low-level 
-information about the bootloading protocol and is available from Atmel 
+The document `QTAN0051 - Bootloader` gives additional low-level
+information about the bootloading protocol and is available from Atmel
 under NDA.
