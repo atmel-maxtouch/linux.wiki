@@ -16,15 +16,18 @@ Changes since maxtouch-20140619
 
 maxtouch-v3.0 files:
   *  https://github.com/atmel-maxtouch/linux/raw/maxtouch-v3.0-20150501/drivers/input/touchscreen/atmel_mxt_ts.c
-  *  https://github.com/atmel-maxtouch/linux/raw/maxtouch-v3.0-20150501/include/linux/i2c/atmel_mxt_ts.h
+  *  https://github.com/atmel-maxtouch/linux/raw/maxtouch-v3.0-20150501/include/linux/platform_data/atmel_mxt_ts.h
+  *  https://github.com/atmel-maxtouch/linux/raw/maxtouch-v3.0-20150501/include/dt-bindings/input/atmel_mxt_ts.h
 
 maxtouch-v3.10 files:
   *  https://github.com/atmel-maxtouch/linux/raw/maxtouch-v3.10-20150501/drivers/input/touchscreen/atmel_mxt_ts.c
-  *  https://github.com/atmel-maxtouch/linux/raw/maxtouch-v3.10-20150501/include/linux/i2c/atmel_mxt_ts.h
+  *  https://github.com/atmel-maxtouch/linux/raw/maxtouch-v3.10-20150501/include/linux/platform_data/atmel_mxt_ts.h
+  *  https://github.com/atmel-maxtouch/linux/raw/maxtouch-v3.10-20150501/include/dt-bindings/input/atmel_mxt_ts.h
 
 maxtouch-v3.14 files:
   *  https://github.com/atmel-maxtouch/linux/raw/maxtouch-v3.14-20150501/drivers/input/touchscreen/atmel_mxt_ts.c
-  *  https://github.com/atmel-maxtouch/linux/raw/maxtouch-v3.14-20150501/include/linux/i2c/atmel_mxt_ts.h
+  *  https://github.com/atmel-maxtouch/linux/raw/maxtouch-v3.14-20150501/include/linux/platform_data/atmel_mxt_ts.h
+  *  https://github.com/atmel-maxtouch/linux/raw/maxtouch-v3.14-20150501/include/dt-bindings/input/atmel_mxt_ts.h
 
 ---
 #### maxtouch-20140619
