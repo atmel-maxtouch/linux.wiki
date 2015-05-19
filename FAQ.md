@@ -1,10 +1,14 @@
 Frequently Asked Questions
 ==========================
 
-#### Does the driver support older chips?
+#### Which version/release/tag of the Linux driver supports which maXTouch devices?
 
-Our driver is generally chip-independent and fully backward compatible.
-We have ported our driver into a range of Linux kernels
+The latest releases of the driver are written to be backwards compatible with
+all older maXTouch chips.
+
+As a general rule, you should use the latest release from [[Releases]]. Refer to
+[[Driver-Integration#branches]] for which branch is suitable for your Linux
+kernel version.
 
 #### What is the plan for upstreaming the github driver to Linux mainline kernel?
 
@@ -15,11 +19,26 @@ linux-input mailing list.
 The current patch queue for mainline submission can be seen at:
 https://github.com/dtor/input/compare/next...ndyer:for-dtor
 
+#### Does your driver support older Linux kernel versions?
+
+The major API break is caused by the multitouch protocol handling.
+
+The MT protocol B or "MT slots" was a performance improvement introduced
+to stop the reporting of every bit of active touch state in every sync.
+This works well with maXTouch because a touch message is only generated
+when the touch state changes.
+
+We have older branches for Linux v2.6.35 and v2.6.28 (before MT slots)
+which may be updated on customer request.
+
 #### Do you provide any tools to test your chips/driver?
 
 Yes, we do provide a range of utilities that can be used in various
-environments to perform numerous operations. Please refer to following
-sections of this document for a brief overview of their features:
+environments to perform numerous operations.
+
+* The [mxt-app command line tool](https://github.com/atmel-maxtouch/mxt-app/)
+* See [[Android#debugging-tools]]
+* maXTouch Studio, available from Atmel
 
 #### I see family ID mismatch. What should I do?
 
@@ -57,19 +76,11 @@ We recommend using the standard Linux USB hid-multitouch driver, see USB.
 The interrupt/CHG line is configured wrongly. You should enable CHG line
 mode 1 and the RETRIGEN feature.
 
-#### Does your driver support older Linux kernel versions?
-
-The major API break is caused by the multitouch protocol handling.
-
-The MT protocol B or "MT slots" was a performance improvement introduced
-to stop the reporting of every bit of active touch state in every sync.
-This works well with maXTouch because a touch message is only generated
-when the touch state changes.
-
-We have older branches for Linux v2.6.35 and v2.6.28 (before MT slots)
-which may be updated on customer request.
-
 #### The driver in my system doesn't support the DebugInterface. Can I still use tool support?
 
 You may be able to use the i2c-dev interface, see
 [mxt-app](https://github.com/atmel-maxtouch/mxt-app/blob/master/README.md#i2c-debug-interface)
+
+#### How can I get further support?
+
+Please contact touch@atmel.com
