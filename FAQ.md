@@ -76,10 +76,18 @@ We recommend using the standard Linux USB hid-multitouch driver, see USB.
 The interrupt/CHG line is configured wrongly. You should enable CHG line
 mode 1 and the RETRIGEN feature.
 
-#### The driver in my system doesn't support the DebugInterface. Can I still use tool support?
+#### The driver in my system doesn't support the [[Debug Interface]]. Can I still use tool support?
 
 You may be able to use the i2c-dev interface, see
 [mxt-app](https://github.com/atmel-maxtouch/mxt-app/blob/master/README.md#i2c-debug-interface)
+
+#### Under Android the touchscreen is detected as a mouse
+
+In this mode, touch inputs will move a circle around the screen in a relative fashion.
+
+You need to make sure the IDC file has the correct setting `touch.deviceType = touchScreen` to tell android to treat it as a touchscreen. The IDC filename should match the input device name as reported by `getevent`
+
+See [IDC file documentation](https://source.android.com/devices/input/input-device-configuration-files.html#location)
 
 #### How can I get further support?
 
