@@ -23,10 +23,10 @@ Using atmel\_mxt\_ts kernel driver
 The “enc” firmware files must be converted into raw format:
 
 ```
-xxd -r -p firmware.enc > /lib/firmware/maxtouch.fw
+xxd -r -p firmware.enc > maxtouch.fw
 ```
 
-The file must be placed in the firmware loader path. Then, issuing
+The file must be placed in the firmware loader path, normally `/lib/firmware/` on Linux systems. Then, issuing
 the following command will trigger firmware update:
 
 ```
