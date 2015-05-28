@@ -5,7 +5,7 @@ Introduction
 ------------
 
 This documentation gives information about integrating, building,
-configuring, and debuging drivers for Atmel maXTouch devices under
+configuring, and debugging drivers for Atmel maXTouch devices under
 Linux and Android. It assumes that the reader has either prior general
 understanding of Linux platform (e.g. installation, compilation) or is
 capable of finding the relevant information from the web.
