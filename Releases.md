@@ -15,19 +15,19 @@ Changes since maxtouch-20140619
  * Full changelog: <https://github.com/atmel-maxtouch/linux/compare/maxtouch-v3.14-20140619...maxtouch-v3.14-20150501>
 
 maxtouch-v3.0 files:
-  *  https://github.com/atmel-maxtouch/linux/raw/maxtouch-v3.0-20150501/drivers/input/touchscreen/atmel_mxt_ts.c
-  *  https://github.com/atmel-maxtouch/linux/raw/maxtouch-v3.0-20150501/include/linux/platform_data/atmel_mxt_ts.h
-  *  https://github.com/atmel-maxtouch/linux/raw/maxtouch-v3.0-20150501/include/dt-bindings/input/atmel_mxt_ts.h
+  *  https://github.com/atmel-maxtouch/linux/blob/maxtouch-v3.0-20150501/drivers/input/touchscreen/atmel_mxt_ts.c
+  *  https://github.com/atmel-maxtouch/linux/blob/maxtouch-v3.0-20150501/include/linux/platform_data/atmel_mxt_ts.h
+  *  https://github.com/atmel-maxtouch/linux/blob/maxtouch-v3.0-20150501/include/dt-bindings/input/atmel_mxt_ts.h
 
 maxtouch-v3.10 files:
-  *  https://github.com/atmel-maxtouch/linux/raw/maxtouch-v3.10-20150501/drivers/input/touchscreen/atmel_mxt_ts.c
-  *  https://github.com/atmel-maxtouch/linux/raw/maxtouch-v3.10-20150501/include/linux/platform_data/atmel_mxt_ts.h
-  *  https://github.com/atmel-maxtouch/linux/raw/maxtouch-v3.10-20150501/include/dt-bindings/input/atmel_mxt_ts.h
+  *  https://github.com/atmel-maxtouch/linux/blob/maxtouch-v3.10-20150501/drivers/input/touchscreen/atmel_mxt_ts.c
+  *  https://github.com/atmel-maxtouch/linux/blob/maxtouch-v3.10-20150501/include/linux/platform_data/atmel_mxt_ts.h
+  *  https://github.com/atmel-maxtouch/linux/blob/maxtouch-v3.10-20150501/include/dt-bindings/input/atmel_mxt_ts.h
 
 maxtouch-v3.14 files:
-  *  https://github.com/atmel-maxtouch/linux/raw/maxtouch-v3.14-20150501/drivers/input/touchscreen/atmel_mxt_ts.c
-  *  https://github.com/atmel-maxtouch/linux/raw/maxtouch-v3.14-20150501/include/linux/platform_data/atmel_mxt_ts.h
-  *  https://github.com/atmel-maxtouch/linux/raw/maxtouch-v3.14-20150501/include/dt-bindings/input/atmel_mxt_ts.h
+  *  https://github.com/atmel-maxtouch/linux/blob/maxtouch-v3.14-20150501/drivers/input/touchscreen/atmel_mxt_ts.c
+  *  https://github.com/atmel-maxtouch/linux/blob/maxtouch-v3.14-20150501/include/linux/platform_data/atmel_mxt_ts.h
+  *  https://github.com/atmel-maxtouch/linux/blob/maxtouch-v3.14-20150501/include/dt-bindings/input/atmel_mxt_ts.h
 
 ---
 #### maxtouch-20140619
@@ -44,12 +44,12 @@ Changes since maxtouch-v3.0-20140316
  * Full changelog: <https://github.com/atmel-maxtouch/linux/compare/maxtouch-v3.0-20140316...maxtouch-v3.0-20140619>
 
 maxtouch-v3.0 files:
-  *  https://github.com/atmel-maxtouch/linux/raw/maxtouch-v3.0-20140619/drivers/input/touchscreen/atmel_mxt_ts.c
-  *  https://github.com/atmel-maxtouch/linux/raw/maxtouch-v3.0-20140619/include/linux/i2c/atmel_mxt_ts.h
+  *  https://github.com/atmel-maxtouch/linux/blob/maxtouch-v3.0-20140619/drivers/input/touchscreen/atmel_mxt_ts.c
+  *  https://github.com/atmel-maxtouch/linux/blob/maxtouch-v3.0-20140619/include/linux/i2c/atmel_mxt_ts.h
 
 maxtouch-v3.14 files:
-  *  https://github.com/atmel-maxtouch/linux/raw/maxtouch-v3.14-20140619/drivers/input/touchscreen/atmel_mxt_ts.c
-  *  https://github.com/atmel-maxtouch/linux/raw/maxtouch-v3.14-20140619/include/linux/i2c/atmel_mxt_ts.h
+  *  https://github.com/atmel-maxtouch/linux/blob/maxtouch-v3.14-20140619/drivers/input/touchscreen/atmel_mxt_ts.c
+  *  https://github.com/atmel-maxtouch/linux/blob/maxtouch-v3.14-20140619/include/linux/i2c/atmel_mxt_ts.h
 
 Errata
  * In case of info block CRC mismatch, "calculated= read=" values are swapped
@@ -69,8 +69,8 @@ Changes since maxtouch-v3.0-20130628:
  * Full changelog: <https://github.com/atmel-maxtouch/linux/compare/maxtouch-v3.0-20130628...maxtouch-v3.0-20140316>
 
 Files:
-  *  https://github.com/atmel-maxtouch/linux/raw/maxtouch-v3.0-20140316/drivers/input/touchscreen/atmel_mxt_ts.c
-  *  https://github.com/atmel-maxtouch/linux/raw/maxtouch-v3.0-20140316/include/linux/i2c/atmel_mxt_ts.h
+  *  https://github.com/atmel-maxtouch/linux/blob/maxtouch-v3.0-20140316/drivers/input/touchscreen/atmel_mxt_ts.c
+  *  https://github.com/atmel-maxtouch/linux/blob/maxtouch-v3.0-20140316/include/linux/i2c/atmel_mxt_ts.h
 
 Errata:
  * In case of info block CRC mismatch, "calculated= read=" values are swapped
@@ -82,8 +82,8 @@ Port 2.6.35 driver to v2.6.38:
  * Use MT protocol A input reporting to be compatible with Android 2.2
 
 Files:
-  *  https://github.com/atmel-maxtouch/linux/raw/maxtouch-v2.6.38-20131029/drivers/input/touchscreen/atmel_mxt_ts.c
-  *  https://github.com/atmel-maxtouch/linux/raw/maxtouch-v2.6.38-20131029/include/linux/i2c/atmel_mxt_ts.h
+  *  https://github.com/atmel-maxtouch/linux/blob/maxtouch-v2.6.38-20131029/drivers/input/touchscreen/atmel_mxt_ts.c
+  *  https://github.com/atmel-maxtouch/linux/blob/maxtouch-v2.6.38-20131029/include/linux/i2c/atmel_mxt_ts.h
 
 Errata:
  * debug in proc_t9_messages causes compile warning
@@ -101,8 +101,8 @@ Changes since maxtouch-v3.0-20130524:
  * Various minor non-functional changes relating to upstreaming work
 
 Files:
-  *  https://github.com/atmel-maxtouch/linux/raw/maxtouch-v3.0-20130628/drivers/input/touchscreen/atmel_mxt_ts.c
-  *  https://github.com/atmel-maxtouch/linux/raw/maxtouch-v3.0-20130628/include/linux/i2c/atmel_mxt_ts.h
+  *  https://github.com/atmel-maxtouch/linux/blob/maxtouch-v3.0-20130628/drivers/input/touchscreen/atmel_mxt_ts.c
+  *  https://github.com/atmel-maxtouch/linux/blob/maxtouch-v3.0-20130628/include/linux/i2c/atmel_mxt_ts.h
 
 ---
 #### [maxtouch-v3.0-20130524](https://github.com/atmel-maxtouch/linux/commits/maxtouch-v3.0-20130524)
@@ -113,8 +113,8 @@ Changes since maxtouch-v3.0-20130503:
  * Fix RETRIGEN workaround support
 
 Files:
-  *  https://github.com/atmel-maxtouch/linux/raw/maxtouch-v3.0-20130524/drivers/input/touchscreen/atmel_mxt_ts.c
-  *  https://github.com/atmel-maxtouch/linux/raw/maxtouch-v3.0-20130524/include/linux/i2c/atmel_mxt_ts.h
+  *  https://github.com/atmel-maxtouch/linux/blob/maxtouch-v3.0-20130524/drivers/input/touchscreen/atmel_mxt_ts.c
+  *  https://github.com/atmel-maxtouch/linux/blob/maxtouch-v3.0-20130524/include/linux/i2c/atmel_mxt_ts.h
 
 ---
 #### [maxtouch-v3.0-20130503](https://github.com/atmel-maxtouch/linux/commits/maxtouch-v3.0-20130503)
@@ -126,8 +126,8 @@ Changes since maxtouch-v3.0-20121214:
  * Allow missing objects when downgrading firmware
 
 Files:
-  *  https://github.com/atmel-maxtouch/linux/raw/maxtouch-v3.0-20130503/drivers/input/touchscreen/atmel_mxt_ts.c
-  *  https://github.com/atmel-maxtouch/linux/raw/maxtouch-v3.0-20130503/include/linux/i2c/atmel_mxt_ts.h
+  *  https://github.com/atmel-maxtouch/linux/blob/maxtouch-v3.0-20130503/drivers/input/touchscreen/atmel_mxt_ts.c
+  *  https://github.com/atmel-maxtouch/linux/blob/maxtouch-v3.0-20130503/include/linux/i2c/atmel_mxt_ts.h
 
 ---
 #### [maxtouch-v3.0-20130412](https://github.com/atmel-maxtouch/linux/commits/maxtouch-v3.0-20130412)
@@ -155,8 +155,8 @@ Changes since maxtouch-v3.0-20130412:
  * Remove EARLY_SUSPEND support
 
 Files:
-  *  https://github.com/atmel-maxtouch/linux/raw/maxtouch-v3.0-20130412/drivers/input/touchscreen/atmel_mxt_ts.c
-  *  https://github.com/atmel-maxtouch/linux/raw/maxtouch-v3.0-20130412/include/linux/i2c/atmel_mxt_ts.h
+  *  https://github.com/atmel-maxtouch/linux/blob/maxtouch-v3.0-20130412/drivers/input/touchscreen/atmel_mxt_ts.c
+  *  https://github.com/atmel-maxtouch/linux/blob/maxtouch-v3.0-20130412/include/linux/i2c/atmel_mxt_ts.h
 
 Notes:
  *  T18 CTRL should be configured with CHG in Mode 1, level triggering is recommended, however RETRIGEN should be enabled if edge triggering is used
@@ -180,8 +180,8 @@ Changes since maxtouch-v3.0-16-Oct-2012:
 
 Files:
   *  https://github.com/atmel-maxtouch/linux/commits/maxtouch-v3.0-20121214
-  *  https://github.com/atmel-maxtouch/linux/raw/maxtouch-v3.0-20121214/drivers/input/touchscreen/atmel_mxt_ts.c
-  *  https://github.com/atmel-maxtouch/linux/raw/maxtouch-v3.0-20121214/include/linux/i2c/atmel_mxt_ts.h
+  *  https://github.com/atmel-maxtouch/linux/blob/maxtouch-v3.0-20121214/drivers/input/touchscreen/atmel_mxt_ts.c
+  *  https://github.com/atmel-maxtouch/linux/blob/maxtouch-v3.0-20121214/include/linux/i2c/atmel_mxt_ts.h
 
 Notes:
   *  T18 CTRL should be configured with CHG in Mode 1, level triggering is recommended, however RETRIGEN should be enabled if edge triggering is used
@@ -196,8 +196,8 @@ Known issues:
   * Fix occasional crash on probe
 
 Files:
-  *  https://raw.github.com/atmel-maxtouch/linux/maxtouch-v2.6.35-13-Nov-2012/drivers/input/touchscreen/atmel_mxt_ts.c
-  *  https://raw.github.com/atmel-maxtouch/linux/maxtouch-v2.6.35-13-Nov-2012/include/linux/i2c/atmel_mxt_ts.h
+  *  https://github.com/atmel-maxtouch/linux/blob/maxtouch-v2.6.35-13-Nov-2012/drivers/input/touchscreen/atmel_mxt_ts.c
+  *  https://github.com/atmel-maxtouch/linux/blob/maxtouch-v2.6.35-13-Nov-2012/include/linux/i2c/atmel_mxt_ts.h
 
 Notes:
   *  T18 CTRL should be configured with CHG in Mode 1, level triggering is recommended, however RETRIGEN should be enabled if edge triggering is used
@@ -221,8 +221,8 @@ Changes since maxtouch-v3.0-4-Sep-2012:
   * Fix a couple of indentation problems
 
 Files:
-  *  https://github.com/atmel-maxtouch/linux/raw/maxtouch-v3.0-16-Oct-2012/drivers/input/touchscreen/atmel_mxt_ts.c
-  *  https://github.com/atmel-maxtouch/linux/raw/maxtouch-v3.0-16-Oct-2012/include/linux/i2c/atmel_mxt_ts.h
+  *  https://github.com/atmel-maxtouch/linux/blob/maxtouch-v3.0-16-Oct-2012/drivers/input/touchscreen/atmel_mxt_ts.c
+  *  https://github.com/atmel-maxtouch/linux/blob/maxtouch-v3.0-16-Oct-2012/include/linux/i2c/atmel_mxt_ts.h
 
 Notes:
   *  T18 CTRL should be configured with CHG in Mode 1, level triggering is recommended, however RETRIGEN should be enabled if edge triggering is used
@@ -239,8 +239,8 @@ Backport of maxtouch-v3.0-4-Sep-2012:
 
 Files:
   *  https://github.com/atmel-maxtouch/linux/commits/maxtouch-v2.6.35-15-Oct-2012
-  *  https://raw.github.com/atmel-maxtouch/linux/maxtouch-v2.6.35-15-Oct-2012/drivers/input/touchscreen/atmel_mxt_ts.c
-  *  https://raw.github.com/atmel-maxtouch/linux/maxtouch-v2.6.35-15-Oct-2012/include/linux/i2c/atmel_mxt_ts.h
+  *  https://github.com/atmel-maxtouch/linux/blob/maxtouch-v2.6.35-15-Oct-2012/drivers/input/touchscreen/atmel_mxt_ts.c
+  *  https://github.com/atmel-maxtouch/linux/blob/maxtouch-v2.6.35-15-Oct-2012/include/linux/i2c/atmel_mxt_ts.h
 
 Notes:
   *  T18 CTRL should be configured with CHG in Mode 1, level triggering is recommended, however RETRIGEN should be enabled if edge triggering is used
@@ -258,8 +258,8 @@ Known issues:
   * Increased delay in bootloader CHG line handling
 
 Files:
-  *  https://github.com/atmel-maxtouch/linux/raw/maxtouch-v3.0-4-Sep-2012/drivers/input/touchscreen/atmel_mxt_ts.c
-  *  https://github.com/atmel-maxtouch/linux/raw/maxtouch-v3.0-4-Sep-2012/include/linux/i2c/atmel_mxt_ts.h
+  *  https://github.com/atmel-maxtouch/linux/blob/maxtouch-v3.0-4-Sep-2012/drivers/input/touchscreen/atmel_mxt_ts.c
+  *  https://github.com/atmel-maxtouch/linux/blob/maxtouch-v3.0-4-Sep-2012/include/linux/i2c/atmel_mxt_ts.h
 
 Notes:
   *  T18 CTRL should be configured with CHG in Mode 1, level triggering is recommended, however RETRIGEN should be enabled if edge triggering is used
@@ -295,8 +295,8 @@ Errata:
   *  Numerous other small improvements and bugfixes
 
 Files:
-  *  https://github.com/atmel-maxtouch/linux/raw/maxtouch-v3.0-16-Aug-2012/drivers/input/touchscreen/atmel_mxt_ts.c
-  *  https://github.com/atmel-maxtouch/linux/raw/maxtouch-v3.0-16-Aug-2012/include/linux/i2c/atmel_mxt_ts.h
+  *  https://github.com/atmel-maxtouch/linux/blob/maxtouch-v3.0-16-Aug-2012/drivers/input/touchscreen/atmel_mxt_ts.c
+  *  https://github.com/atmel-maxtouch/linux/blob/maxtouch-v3.0-16-Aug-2012/include/linux/i2c/atmel_mxt_ts.h
 
 Notes:
   *  T18 CTRL should be configured with CHG in Mode 1, level triggering is recommended, however RETRIGEN should be enabled if edge triggering is used
@@ -312,8 +312,8 @@ Backport of maxtouch-v2.6.35-7-Feb-2012:
  * Fix small bugs with newlines in dmesg output
 
 Files:
- * https://github.com/atmel-maxtouch/linux/raw/maxtouch-v2.6.28-9-Feb-2012/drivers/input/touchscreen/atmel_mxt_ts.c
- * https://github.com/atmel-maxtouch/linux/raw/maxtouch-v2.6.28-9-Feb-2012/include/linux/i2c/atmel_mxt_ts.h
+ * https://github.com/atmel-maxtouch/linux/blob/maxtouch-v2.6.28-9-Feb-2012/drivers/input/touchscreen/atmel_mxt_ts.c
+ * https://github.com/atmel-maxtouch/linux/blob/maxtouch-v2.6.28-9-Feb-2012/include/linux/i2c/atmel_mxt_ts.h
 
 Known issues:
  * Driver initialisation can fail if touches are present on startup - http://code.google.com/p/chromium-os/issues/detail?id=22220
@@ -327,8 +327,8 @@ Known issues:
  * Various patch cleanups for upstream submission
 
 Files:
- * https://github.com/atmel-maxtouch/linux/raw/maxtouch-v2.6.35-7-Feb-2012/drivers/input/touchscreen/atmel_mxt_ts.c
- * https://github.com/atmel-maxtouch/linux/raw/maxtouch-v2.6.35-7-Feb-2012/include/linux/i2c/atmel_mxt_ts.h
+ * https://github.com/atmel-maxtouch/linux/blob/maxtouch-v2.6.35-7-Feb-2012/drivers/input/touchscreen/atmel_mxt_ts.c
+ * https://github.com/atmel-maxtouch/linux/blob/maxtouch-v2.6.35-7-Feb-2012/include/linux/i2c/atmel_mxt_ts.h
 
 Known issues:
  * MXT_MAX_FINGER should be updated appropriately for the chip being used (set to maximum number of touches * number of T9 instances)
@@ -343,8 +343,8 @@ Known issues:
  * Various patch cleanups for upstream submission
 
 Files:
- * https://github.com/atmel-maxtouch/linux/raw/maxtouch-v3.0-27-Jan-2012/drivers/input/touchscreen/atmel_mxt_ts.c
- * https://github.com/atmel-maxtouch/linux/raw/maxtouch-v3.0-27-Jan-2012/include/linux/i2c/atmel_mxt_ts.h
+ * https://github.com/atmel-maxtouch/linux/blob/maxtouch-v3.0-27-Jan-2012/drivers/input/touchscreen/atmel_mxt_ts.c
+ * https://github.com/atmel-maxtouch/linux/blob/maxtouch-v3.0-27-Jan-2012/include/linux/i2c/atmel_mxt_ts.h
 
 Known issues:
  * MXT_MAX_FINGER should be updated appropriately for the chip being used (set to maximum number of touches * number of T9 instances)
@@ -362,8 +362,8 @@ Known issues:
  * Some small improvements in debugging output
 
 Files:
- * https://github.com/atmel-maxtouch/linux/raw/maxtouch-v2.6.35-23-Jan-2012/drivers/input/touchscreen/atmel_mxt_ts.c
- * https://github.com/atmel-maxtouch/linux/raw/maxtouch-v2.6.35-23-Jan-2012/include/linux/i2c/atmel_mxt_ts.h
+ * https://github.com/atmel-maxtouch/linux/blob/maxtouch-v2.6.35-23-Jan-2012/drivers/input/touchscreen/atmel_mxt_ts.c
+ * https://github.com/atmel-maxtouch/linux/blob/maxtouch-v2.6.35-23-Jan-2012/include/linux/i2c/atmel_mxt_ts.h
 
 ---
 #### [maxtouch-v3.0-20-Jan-2012](https://github.com/atmel-maxtouch/linux/commits/maxtouch-v3.0-20-Jan-2012)
@@ -381,15 +381,15 @@ Files:
    * Numerous small improvements in debugging output and code formatting
 
 Files:
- * https://github.com/atmel-maxtouch/linux/raw/maxtouch-v3.0-20-Jan-2012/drivers/input/touchscreen/atmel_mxt_ts.c
- * https://github.com/atmel-maxtouch/linux/raw/maxtouch-v3.0-20-Jan-2012/include/linux/i2c/atmel_mxt_ts.h
+ * https://github.com/atmel-maxtouch/linux/blob/maxtouch-v3.0-20-Jan-2012/drivers/input/touchscreen/atmel_mxt_ts.c
+ * https://github.com/atmel-maxtouch/linux/blob/maxtouch-v3.0-20-Jan-2012/include/linux/i2c/atmel_mxt_ts.h
 
 ---
 #### [maxtouch-v2.6.35-22-Dec-2011](https://github.com/atmel-maxtouch/linux/commits/maxtouch-v2.6.35-22-Dec-2011)
  * Previous 2.6.35 work
  * Address numerous revision comments
- * https://github.com/atmel-maxtouch/linux/raw/maxtouch-v2.6.35-22-Dec-2011/drivers/input/touchscreen/atmel_mxt_ts.c
- * https://github.com/atmel-maxtouch/linux/raw/maxtouch-v2.6.35-22-Dec-2011/include/linux/i2c/atmel_mxt_ts.h
+ * https://github.com/atmel-maxtouch/linux/blob/maxtouch-v2.6.35-22-Dec-2011/drivers/input/touchscreen/atmel_mxt_ts.c
+ * https://github.com/atmel-maxtouch/linux/blob/maxtouch-v2.6.35-22-Dec-2011/include/linux/i2c/atmel_mxt_ts.h
 
 ---
 #### [maxtouch-v2.6.35-24-Nov-2011](https://github.com/atmel-maxtouch/linux/commits/maxtouch-v2.6.35-24-Nov-2011)
@@ -397,8 +397,8 @@ Files:
  * Tested on mXT143E
 
 Files:
- * https://github.com/atmel-maxtouch/linux/raw/maxtouch-v2.6.35-24-Nov-2011/drivers/input/touchscreen/atmel_mxt_ts.c
- * https://github.com/atmel-maxtouch/linux/raw/maxtouch-v2.6.35-24-Nov-2011/include/linux/i2c/atmel_mxt_ts.h
+ * https://github.com/atmel-maxtouch/linux/blob/maxtouch-v2.6.35-24-Nov-2011/drivers/input/touchscreen/atmel_mxt_ts.c
+ * https://github.com/atmel-maxtouch/linux/blob/maxtouch-v2.6.35-24-Nov-2011/include/linux/i2c/atmel_mxt_ts.h
 
 ---
 #### [maxtouch-v3.0-23-Nov-2011](https://github.com/atmel-maxtouch/linux/commits/maxtouch-v3.0-23-Nov-2011)
