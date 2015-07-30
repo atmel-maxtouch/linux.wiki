@@ -1,6 +1,24 @@
 atmel_mxt_ts Release History
 ============================
 
+#### maxtouch-20150730
+
+Changes since maxtouch-20140501
+ * Merge upstream change
+   * Use ABS_MT_DISTANCE for hover reporting
+   * Combine T9 and T100 init functions
+ * Improve reporting of stylus buttons
+ * Add support for ACPI
+ * Remove "Interrupt triggered but zero messages" warning
+ * Remove "Must have reset GPIO to use regulator support" debug
+ * Numerous other minor fixes
+ * Full changelog: <https://github.com/atmel-maxtouch/linux/compare/maxtouch-v3.14-20150501...atmel-maxtouch:maxtouch-v3.14-20150730>
+
+maxtouch-v3.14 files:
+  *  https://github.com/atmel-maxtouch/linux/blob/maxtouch-v3.14-20150501/drivers/input/touchscreen/atmel_mxt_ts.c
+  *  https://github.com/atmel-maxtouch/linux/blob/maxtouch-v3.14-20150501/include/linux/platform_data/atmel_mxt_ts.h
+  *  https://github.com/atmel-maxtouch/linux/blob/maxtouch-v3.14-20150501/include/dt-bindings/input/atmel_mxt_ts.h
+
 #### maxtouch-20150501
 
 Changes since maxtouch-20140619
