@@ -19,6 +19,7 @@ maxtouch-v3.14 files:
   *  https://github.com/atmel-maxtouch/linux/blob/maxtouch-v3.14-20150501/include/linux/platform_data/atmel_mxt_ts.h
   *  https://github.com/atmel-maxtouch/linux/blob/maxtouch-v3.14-20150501/include/dt-bindings/input/atmel_mxt_ts.h
 
+---
 #### maxtouch-20150501
 
 Changes since maxtouch-20140619
