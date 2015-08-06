@@ -40,11 +40,22 @@ The particular changes leading to that release could be seen at:
 Several branches are provided, to allow for API changes across versions
 of the kernel:
 
-|Branch         | Linux kernel version | API changes              |
-|---------------|----------------------|--------------------------|
-|maxtouch-v3.0  | v2.6.39 to v3.5      | Has early suspend        |
-|maxtouch-v3.10 | v3.7 to v3.12        | print_hex_dump(), input_mt_init_slots(), INPUT_MT_DIRECT, INPUT_MT_POINTER |
-|maxtouch-v3.14 | v3.13 on             | irq_get_trigger_type()   |
+[maxtouch-v3.0](https://github.com/atmel-maxtouch/linux/commits/maxtouch-v3.0)
+* Use on Linux v2.6.39 to v3.5
+* Has early suspend
+
+[maxtouch-v3.10](https://github.com/atmel-maxtouch/linux/commits/maxtouch-v3.10)
+* Use on Linux v3.7 to v3.12
+* print_hex_dump() added
+* input_mt_init_slots() requires 
+* INPUT_MT_DIRECT added
+* INPUT_MT_POINTER added
+
+[maxtouch-v3.14](https://github.com/atmel-maxtouch/linux/commits/maxtouch-v3.14)
+* Use on Linux v3.13 on
+* irq_get_trigger_type()
+* `set_bit(EV_ABS, input_dev->evbit)` due to https://github.com/torvalds/linux/commit/2c9a9cfec
+* `.owner = THIS_MODULE` removed due to https://github.com/torvalds/linux/commit/800e3b9a680
 
 These branches are never rebased, and apart from API changes they track
 our development targeted for the mainline kernel.
