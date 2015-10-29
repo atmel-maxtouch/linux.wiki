@@ -4,17 +4,19 @@ Android Devices
 Android Kernel Versions
 -----------------------
 
-Android uses the following Linux kernel versions:
+Android uses the following Linux kernel versions by default. There is a range of Linux kernel versions which it is possible to run each Android release on. Often a BSP (Board Support Package) is used which has a slightly different Linux version.
+
+See [[Driver-Integration#branches]] for the correct branch to use.
 
 Android version            | Linux kernel version
 ---------------------------|----------------------
 2.3.x (Gingerbread)        | 2.6.35
 3.0.x (Honeycomb)          | 2.6.36
-4.0.x (Ice Cream Sandwich) | 3.0
-4.1.x (Jelly Bean)         | 3.0.31 /3.1
-4.2.x (Jelly Bean)         | 3.4
-4.3.x (Jelly Bean)         | 3.4.39
-4.4 (Kitkat)               | 3.4/3.8
+4.x (Ice Cream Sandwich)   | 3.0
+4.x (Jelly Bean)           | 3.0/3.1/3.4
+4.4 (Kitkat)               | 3.4/3.8/3.10
+5.0 (Lollipop)             | 3.16
+6.0 (Marshmallow)          | 3.18
 
 Initialising driver module
 --------------------------
