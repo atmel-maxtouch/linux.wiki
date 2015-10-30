@@ -6,7 +6,7 @@ Frequently Asked Questions
 The latest releases of the driver are written to be backwards compatible with
 all older maXTouch chips.
 
-As a general rule, you should use the latest release from [[Releases]]. Refer to
+As a general rule, you should use the latest release. Refer to
 [[Driver-Integration#branches]] for which branch is suitable for your Linux
 kernel version.
 
