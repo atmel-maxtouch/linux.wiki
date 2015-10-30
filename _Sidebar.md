@@ -4,7 +4,6 @@
   * [[Config Update]]
   * [[Debug Interface]]
   * [[Firmware Upgrade]]
-  * [[Releases]]
 * [[Android]]
 * [[HID over I2C]]
 * [[USB]]
