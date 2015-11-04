@@ -52,6 +52,10 @@ This situation generally arises when the user is using a config not
 meant for this chip/firmware. Please ensure that the correct config is
 being used.
 
+#### What is the difference between the T9 and T100 touch objects?
+
+Earlier Atmel maXTouch chips use the T9 touch object. This has now been replaced by the T100 object which is configured using different parameters, and provides enhanced capabilities and reporting. The atmel_mxt_ts driver supports both objects and it will automatically detect which is present on probe.
+
 #### I observe “I2C transfer failed” error messages. What could be the issue?
 
 This problem could be due to any of following reasons, but not limited
