@@ -46,7 +46,7 @@ Following errors may mean that the configuration that is being used is
 incompatible to the firmware loaded onto the chip:
 
 * Family ID mismatch
-* Varient ID mismatch
+* Variant ID mismatch
 
 This situation generally arises when the user is using a config not
 meant for this chip/firmware. Please ensure that the correct config is
