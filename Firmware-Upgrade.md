@@ -38,7 +38,7 @@ I2C flash using mxt-app
 
 The mxt-app utility can also be used to flash maXTouch chips using the
 i2c-dev interface. This interface is enabled in the kernel configuration
-through CONFIG\_I2C. By default the utility will attempt to locate the
+through CONFIG\_I2C\_CHARDEV. By default the utility will attempt to locate the
 sysfs debug interface to identify the correct I2C adapter and address
 for the chip. However it’s possible for user to manually provide this
 information through command line arguments.
