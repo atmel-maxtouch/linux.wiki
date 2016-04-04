@@ -28,7 +28,7 @@ A0 01 10 AA 18 20 18
 [...]
 ```
 
-It may also be (saved by mxt-app)[https://github.com/atmel-maxtouch/mxt-app/blob/master/README.md#configuration-file-commands].
+It may also be [saved by mxt-app](https://github.com/atmel-maxtouch/mxt-app/blob/master/README.md#configuration-file-commands).
 
 ### .xcfg
 
