@@ -17,7 +17,7 @@ upstream our driver changes. For information about this, read the
 linux-input mailing list.
 
 The current patch queue for mainline submission can be seen at:
-https://github.com/dtor/input/compare/next...ndyer:for-upstream
+https://github.com/dtor/input/compare/next...atmel-maxtouch:for-upstream
 
 #### Does your driver support older Linux kernel versions?
 
